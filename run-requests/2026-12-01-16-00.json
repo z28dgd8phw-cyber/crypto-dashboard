@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-01",
+  "slot": "16-00",
+  "task": "Publish verified BTC/XRP intraday snapshot; retrieve no earlier than 16:00 Europe/Berlin; preserve archive and 10:00 snapshot; actual retrieval timestamps; deploy Pages; PDF/XLSX optional"
+}
