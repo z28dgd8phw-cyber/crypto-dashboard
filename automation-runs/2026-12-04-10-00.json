@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-04",
+  "slot": "10:00",
+  "requested_at": "2026-12-04T10:04:56+01:00",
+  "source": "Binance Spot",
+  "purpose": "Publish verified snapshot with actual retrieval timestamp; preserve prior snapshots"
+}
