@@ -2561,8 +2561,8 @@
     {
       "date": "2026-12-05",
       "coin": "BTC",
-      "price": 45198.0,
-      "trend": "Höheres Hoch / höheres Tief",
+      "price": 42946.48,
+      "trend": "Tieferes Hoch / tieferes Tief",
       "support": "S1 40.454,15 / S2 35.408,31",
       "resistance": "R1 52.091,69 / R2 58.683,39",
       "longZone": "40.454,15–47.045,85",
@@ -2575,14 +2575,14 @@
       "dominance": null,
       "previousClose": 45500.0,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
-      "capturedAt": "2026-12-05T10:00:04.254187+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2026-12-05T16:00:04.044464+01:00",
+      "snapshot": "16-00"
     },
     {
       "date": "2026-12-05",
       "coin": "XRP",
-      "price": 0.7532,
-      "trend": "Höheres Hoch / höheres Tief",
+      "price": 0.7221,
+      "trend": "Tieferes Hoch / tieferes Tief",
       "support": "S1 0,63007 / S2 0,52453",
       "resistance": "R1 0,85717 / R2 0,97873",
       "longZone": "0,63007–0,75163",
@@ -2595,13 +2595,13 @@
       "dominance": null,
       "previousClose": 0.7356,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300",
-      "capturedAt": "2026-12-05T10:00:10.293735+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2026-12-05T16:00:09.011825+01:00",
+      "snapshot": "16-00"
     }
   ],
   "dailyStatus": {
-    "capturedAt": "2026-12-05T10:00:01.000118+01:00",
-    "note": "Binance Spot · 05.12.2026 10:00 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
+    "capturedAt": "2026-12-05T16:00:01.000148+01:00",
+    "note": "Binance Spot · 05.12.2026 16:00 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
     "sources": [
       "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
       "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300"
