@@ -3001,7 +3001,7 @@
     {
       "date": "2026-12-16",
       "coin": "BTC",
-      "price": 44234.99,
+      "price": 43360.02,
       "trend": "Tieferes Hoch / tieferes Tief",
       "support": "S1 43.259,08 / S2 42.211,82",
       "resistance": "R1 45.769,53 / R2 47.232,72",
@@ -3015,14 +3015,14 @@
       "dominance": null,
       "previousClose": 44306.35,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
-      "capturedAt": "2026-12-16T10:00:05.493071+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2026-12-16T16:02:15.208564+01:00",
+      "snapshot": "16-00"
     },
     {
       "date": "2026-12-16",
       "coin": "XRP",
-      "price": 0.7405,
-      "trend": "Seitwärts / gemischte Struktur",
+      "price": 0.7268,
+      "trend": "Tieferes Hoch / tieferes Tief",
       "support": "S1 0,72830 / S2 0,71510",
       "resistance": "R1 0,75840 / R2 0,77530",
       "longZone": "0,72830–0,74520",
@@ -3035,13 +3035,13 @@
       "dominance": null,
       "previousClose": 0.7415,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300",
-      "capturedAt": "2026-12-16T10:00:11.306751+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2026-12-16T16:02:19.772361+01:00",
+      "snapshot": "16-00"
     }
   ],
   "dailyStatus": {
-    "capturedAt": "2026-12-16T10:00:01.000137+01:00",
-    "note": "Binance Spot · 16.12.2026 10:00 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
+    "capturedAt": "2026-12-16T16:02:12.976591+01:00",
+    "note": "Binance Spot · 16.12.2026 16:02 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
     "sources": [
       "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
       "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300"
