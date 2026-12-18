@@ -7751,6 +7751,82 @@
       },
       "retrieved_at": "2026-12-18T10:00:13.029296+01:00",
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "16-00",
+      "coin": "BTC",
+      "price": 44766.89,
+      "trend": "Seitwärts / gemischte Struktur",
+      "zones": {
+        "s2": 42444.42999999999,
+        "s1": 43643.89999999999,
+        "pivot": 45068.60999999999,
+        "r1": 46268.07999999999,
+        "r2": 47692.78999999999,
+        "long": [
+          43643.89999999999,
+          45068.60999999999
+        ],
+        "neutral": [
+          45068.60999999999,
+          46268.07999999999
+        ],
+        "short": [
+          46268.07999999999,
+          47692.78999999999
+        ],
+        "long_stop": 42444.42999999999,
+        "short_stop": 48050.72357142856,
+        "long_targets": [
+          46268.07999999999,
+          47692.78999999999
+        ],
+        "short_targets": [
+          45068.60999999999,
+          43643.89999999999
+        ]
+      },
+      "retrieved_at": "2026-12-18T16:00:03.368535+01:00",
+      "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "16-00",
+      "coin": "XRP",
+      "price": 0.7616,
+      "trend": "Seitwärts / gemischte Struktur",
+      "zones": {
+        "s2": 0.6978,
+        "s1": 0.7301,
+        "pivot": 0.7612,
+        "r1": 0.7935,
+        "r2": 0.8246,
+        "long": [
+          0.7301,
+          0.7612
+        ],
+        "neutral": [
+          0.7612,
+          0.7935
+        ],
+        "short": [
+          0.7935,
+          0.8246
+        ],
+        "long_stop": 0.6978,
+        "short_stop": 0.8297785714285715,
+        "long_targets": [
+          0.7935,
+          0.8246
+        ],
+        "short_targets": [
+          0.7612,
+          0.7301
+        ]
+      },
+      "retrieved_at": "2026-12-18T16:00:08.709017+01:00",
+      "source": "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300"
     }
   ]
 }
