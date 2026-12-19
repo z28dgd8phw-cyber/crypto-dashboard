@@ -3121,8 +3121,8 @@
     {
       "date": "2026-12-19",
       "coin": "BTC",
-      "price": 47036.15,
-      "trend": "Höheres Hoch / höheres Tief",
+      "price": 47279.52,
+      "trend": "Seitwärts / gemischte Struktur",
       "support": "S1 44.298,95 / S2 42.856,28",
       "resistance": "R1 46.703,15 / R2 47.664,68",
       "longZone": "44.298,95–45.260,48",
@@ -3135,14 +3135,14 @@
       "dominance": null,
       "previousClose": 45741.63,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
-      "capturedAt": "2026-12-19T10:00:05.497822+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2026-12-19T16:00:04.249597+01:00",
+      "snapshot": "16-00"
     },
     {
       "date": "2026-12-19",
       "coin": "XRP",
-      "price": 0.7959,
-      "trend": "Höheres Hoch / höheres Tief",
+      "price": 0.7987,
+      "trend": "Seitwärts / gemischte Struktur",
       "support": "S1 0,75250 / S2 0,73430",
       "resistance": "R1 0,78470 / R2 0,79870",
       "longZone": "0,75250–0,76650",
@@ -3155,13 +3155,13 @@
       "dominance": null,
       "previousClose": 0.7707,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300",
-      "capturedAt": "2026-12-19T10:00:10.890033+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2026-12-19T16:00:10.531038+01:00",
+      "snapshot": "16-00"
     }
   ],
   "dailyStatus": {
-    "capturedAt": "2026-12-19T10:00:01.000164+01:00",
-    "note": "Binance Spot · 19.12.2026 10:00 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
+    "capturedAt": "2026-12-19T16:00:01.000163+01:00",
+    "note": "Binance Spot · 19.12.2026 16:00 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
     "sources": [
       "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
       "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300"
