@@ -3241,8 +3241,8 @@
     {
       "date": "2026-12-22",
       "coin": "BTC",
-      "price": 45535.87,
-      "trend": "Tieferes Hoch / tieferes Tief",
+      "price": 45473.01,
+      "trend": "Seitwärts / gemischte Struktur",
       "support": "S1 44.186,13 / S2 43.324,73",
       "resistance": "R1 46.190,79 / R2 47.334,05",
       "longZone": "44.186,13–45.329,39",
@@ -3255,14 +3255,14 @@
       "dominance": null,
       "previousClose": 45047.52,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
-      "capturedAt": "2026-12-22T10:00:04.160077+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2026-12-22T16:02:30.375897+01:00",
+      "snapshot": "16-00"
     },
     {
       "date": "2026-12-22",
       "coin": "XRP",
-      "price": 0.7484,
-      "trend": "Tieferes Hoch / tieferes Tief",
+      "price": 0.7432,
+      "trend": "Seitwärts / gemischte Struktur",
       "support": "S1 0,73907 / S2 0,72373",
       "resistance": "R1 0,77427 / R2 0,79413",
       "longZone": "0,73907–0,75893",
@@ -3275,13 +3275,13 @@
       "dominance": null,
       "previousClose": 0.7544,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300",
-      "capturedAt": "2026-12-22T10:00:10.297590+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2026-12-22T16:02:34.576402+01:00",
+      "snapshot": "16-00"
     }
   ],
   "dailyStatus": {
-    "capturedAt": "2026-12-22T10:00:01.000215+01:00",
-    "note": "Binance Spot · 22.12.2026 10:00 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
+    "capturedAt": "2026-12-22T16:02:28.544472+01:00",
+    "note": "Binance Spot · 22.12.2026 16:02 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
     "sources": [
       "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
       "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300"
