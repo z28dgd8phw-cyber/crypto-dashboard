@@ -1,0 +1,9 @@
+{
+  "date": "2027-01-01",
+  "snapshot": "10:00",
+  "timezone": "Europe/Berlin",
+  "not_before": "2027-01-01T10:00:00+01:00",
+  "source": "Binance Spot",
+  "preserve_history": true,
+  "task": "Generate full BTC/XRP report, all five timeframes, prior UTC day pivots, 30m SVG zones, journal, HTML JSON, optional PDF XLSX, deploy Pages; label delayed retrieval honestly; no heatmaps."
+}
