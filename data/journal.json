@@ -3641,8 +3641,8 @@
     {
       "date": "2027-01-01",
       "coin": "BTC",
-      "price": 49392.56,
-      "trend": "Höheres Hoch / höheres Tief",
+      "price": 49102.72,
+      "trend": "Tieferes Hoch / tieferes Tief",
       "support": "S1 48.274,10 / S2 47.165,24",
       "resistance": "R1 51.091,72 / R2 52.800,48",
       "longZone": "48.274,10–49.982,86",
@@ -3655,14 +3655,14 @@
       "dominance": null,
       "previousClose": 49382.95,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
-      "capturedAt": "2027-01-01T10:00:05.204215+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2027-01-01T17:16:24.742833+01:00",
+      "snapshot": "16-00"
     },
     {
       "date": "2027-01-01",
       "coin": "XRP",
-      "price": 0.7437,
-      "trend": "Höheres Hoch / höheres Tief",
+      "price": 0.7497,
+      "trend": "Seitwärts / gemischte Struktur",
       "support": "S1 0,72223 / S2 0,70467",
       "resistance": "R1 0,76743 / R2 0,79507",
       "longZone": "0,72223–0,74987",
@@ -3675,13 +3675,13 @@
       "dominance": null,
       "previousClose": 0.7398,
       "source": "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300",
-      "capturedAt": "2027-01-01T10:00:10.691990+01:00",
-      "snapshot": "10-00"
+      "capturedAt": "2027-01-01T17:16:29.306199+01:00",
+      "snapshot": "16-00"
     }
   ],
   "dailyStatus": {
-    "capturedAt": "2027-01-01T10:00:01.000118+01:00",
-    "note": "Binance Spot · 01.01.2027 10:00 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
+    "capturedAt": "2027-01-01T17:16:22.584746+01:00",
+    "note": "Binance Spot · 01.01.2027 17:16 Uhr Europe/Berlin; echte Kerzen und Pivot-Szenarien des abgeschlossenen UTC-Vortags. Keine Heatmap.",
     "sources": [
       "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=30m&limit=300",
       "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=30m&limit=300"
